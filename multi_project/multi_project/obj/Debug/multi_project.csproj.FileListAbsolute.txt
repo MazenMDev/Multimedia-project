@@ -1,0 +1,9 @@
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\bin\Debug\multi_project.exe.config
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\bin\Debug\multi_project.exe
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\bin\Debug\multi_project.pdb
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.Properties.Resources.resources
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.exe
+C:\Users\Lenovo\Desktop\Multimedia-project\multi_project\multi_project\obj\Debug\multi_project.pdb
