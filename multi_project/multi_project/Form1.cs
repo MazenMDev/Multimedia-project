@@ -388,9 +388,17 @@ namespace multi_project
                 Bat bat = bats[i];
                 if (bat.alive)
                 {
-                    g.DrawImage(bat.imgs[bat.frame], bat.x, bat.y,
+                    Bitmap frame = bat.imgs[bat.frame];
+                    if (bat.direction == -1)
+                        frame.RotateFlip(RotateFlipType.RotateNoneFlipX);
+
+                    g.DrawImage(frame, bat.x, bat.y,
                         bat.imgs[0].Width * scalling,
                         bat.imgs[0].Height * scalling);
+
+                    // flip back so the stored image isn't permanently changed
+                    if (bat.direction == -1)
+                        frame.RotateFlip(RotateFlipType.RotateNoneFlipX);
                 }
             }
         }
